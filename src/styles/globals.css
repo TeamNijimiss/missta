@@ -655,6 +655,7 @@ a {
 
 .timeline-page {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 14px;
 }
 
@@ -668,10 +669,11 @@ a {
 .timeline-header {
   display: grid;
   gap: 10px;
+  min-width: 0;
 }
 
 .timeline-header-with-selector {
-  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-columns: auto minmax(0, 1fr);
   align-items: start;
 }
 
@@ -697,6 +699,13 @@ a {
 
 .timeline-select-row {
   justify-self: start;
+  min-width: 0;
+  max-width: 100%;
+}
+
+.timeline-select-row .timeline-select {
+  min-width: 0;
+  max-width: 100%;
 }
 
 .timeline-select-label {
@@ -821,6 +830,8 @@ a {
 
 .timeline-virtual-list {
   width: 100%;
+  max-width: 100%;
+  min-width: 0;
 }
 
 .timeline-list-row {
