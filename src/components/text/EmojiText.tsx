@@ -1,4 +1,4 @@
-import { memo, useMemo } from 'react';
+import { memo, useMemo, type JSX } from 'react';
 import type { EmojiMap } from '@/lib/misskey/emoji';
 import { Link } from 'react-router-dom';
 
