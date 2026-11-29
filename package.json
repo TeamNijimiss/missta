@@ -12,23 +12,23 @@
     "deploy:workers:dev": "npm run build && wrangler deploy --env dev"
   },
   "dependencies": {
-    "@tanstack/react-query": "^5.66.11",
-    "lucide-react": "^0.468.0",
-    "react": "^18.3.1",
-    "react-dom": "^18.3.1",
-    "react-image-crop": "^11.0.10",
-    "react-router-dom": "^6.30.1",
-    "react-virtuoso": "^4.18.7",
-    "zustand": "^5.0.3"
+    "@tanstack/react-query": "^5.107.1",
+    "lucide-react": "^1.73.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-image-crop": "^11.1.2",
+    "react-router-dom": "7.18.5",
+    "react-virtuoso": "^4.18.22",
+    "zustand": "^5.1.0"
   },
   "devDependencies": {
-    "@types/node": "^22.10.7",
-    "@types/react": "^18.3.12",
-    "@types/react-dom": "^18.3.1",
-    "@vitejs/plugin-react": "^4.3.4",
-    "typescript": "^5.7.2",
-    "vite": "^6.0.7",
-    "vite-plugin-pwa": "^0.21.1",
-    "wrangler": "^4.90.1"
+    "@types/node": "^26.6.6",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.8",
+    "vite-plugin-pwa": "^2.0.0",
+    "wrangler": "^4.162.0"
   }
 }
